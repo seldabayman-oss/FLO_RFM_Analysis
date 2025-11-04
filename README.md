@@ -2,6 +2,7 @@
 ## FLO_RFM_Analysis
 
 😊 RFM Analysis on Customer Purchase Data 😊
+
 This project involves performing an RFM Analysis on a dataset containing customer purchase history. RFM stands for Recency, Frequency, and Monetary, which are critical metrics for understanding customer behavior and segmenting customers based on their value to the business. Let's dive in and unlock valuable insights! 🚀
 
 📝 Dataset Description
